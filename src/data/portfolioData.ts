@@ -202,7 +202,7 @@ export const experiences = [
     company: "Cognisor AI",
     location: "Saitama, Japan (Remote)",
     startDate: "June, 2026",
-    endDate: "Present",
+    endDate: "Sept, 2026",
     description: [
       "Developing AI-powered applications using Large Language Models (LLMs) and modern AI frameworks",
       "Building and optimizing RAG pipelines for knowledge retrieval and question-answering systems",
